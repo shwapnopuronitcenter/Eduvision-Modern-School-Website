@@ -1,0 +1,8 @@
+{
+  "name": "EduVision Modern School Portal",
+  "description": "A comprehensive, high-performance school management and information portal featuring dynamic notice boards, academic calendars, faculty directories, and an AI-powered school assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
